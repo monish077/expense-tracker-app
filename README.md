@@ -260,12 +260,26 @@ npm install
 ## 🎥 Demo
 
 <img width="2864" height="1476" alt="Exp-tracker-Login" src="https://github.com/user-attachments/assets/72f87910-e5a9-44b8-9460-74a4cbf41e9c" />
+
+
 <img width="2864" height="1476" alt="exp-tracker-Register" src="https://github.com/user-attachments/assets/8b64902e-d8c0-4b73-9fec-e8b948314d60" />
+
+
 <img width="2864" height="1476" alt="exp-tracker-Dashboard1" src="https://github.com/user-attachments/assets/9070538a-b9cb-478c-ae62-f42420c35467" />
+
+
 <img width="2864" height="1476" alt="exp-tracker-Dashboard2" src="https://github.com/user-attachments/assets/474184f2-a8f7-4ca3-ae8b-f479c37e2a01" />
+
+
 <img width="2864" height="1476" alt="exp-tracker-AddExpense" src="https://github.com/user-attachments/assets/13c19b1d-2a19-4bd1-913e-0909db327cd7" />
+
+
 <img width="2864" height="1476" alt="exp-tracker-EditExpense" src="https://github.com/user-attachments/assets/e9234463-3845-4e39-ba74-d7725700a91d" />
+
+
 <img width="2864" height="1476" alt="exp-tracker-DeleteExpense" src="https://github.com/user-attachments/assets/ab40a4a0-d33a-4c43-a3d6-e986d555fbc6" />
+
+
 
 
 ## 👨‍💻 Author
